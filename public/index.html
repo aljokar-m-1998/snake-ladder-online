@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>سلم وثعبان أونلاين</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="start-screen" class="panel"><h1>🎲 سلم وثعبان أونلاين</h1><button id="start-btn" class="btn">ابدأ</button></div>
+<div id="lobby-screen" class="panel" style="display:none;"><button id="create-btn" class="btn">إنشاء غرفة</button><input id="room-input" class="input" placeholder="Room ID"><button id="join-btn" class="btn">انضمام</button><div id="share" style="display:none;"><input id="share-link" readonly><button id="copy-link" class="btn">نسخ الرابط</button></div></div>
+<div id="game-screen" class="panel" style="display:none;"><span id="room-label"></span> | <span id="turn-label"></span><canvas id="board"></canvas><canvas id="dice" width="140" height="140"></canvas><p id="status"></p></div>
+<script src="client.js"></script></body></html>
